@@ -36,7 +36,7 @@ The source files are `Listings.csv` and `Reviews.csv`.
 
 ## Dashboard
 
-[[Download the Power BI file](airbnb_dashboard.pbix)](https://github.com/riyabhatts/Airbnb-Global-Performance-Dashboard/releases/tag/v1.0)
+![Download the Power BI file](airbnb_dashboard.pbix)](https://github.com/riyabhatts/Airbnb-Global-Performance-Dashboard/releases/tag/v1.0)
 
 ### 1. Overview
 Headline counts (cities, hosts, listings, property types, reviewers) and listings by room type over the years hosts joined.
